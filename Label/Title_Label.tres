@@ -1,0 +1,14 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://bun4y5ulvc603"]
+
+[sub_resource type="SystemFont" id="SystemFont_ndxcs"]
+font_names = PackedStringArray("Colonna MT")
+hinting = 0
+multichannel_signed_distance_field = true
+msdf_size = 100
+
+[resource]
+font = SubResource("SystemFont_ndxcs")
+font_size = 60
+font_color = Color(0.0333333, 0, 0.1, 1)
+outline_size = 3
+outline_color = Color(0.116666675, 0, 0.25, 1)
