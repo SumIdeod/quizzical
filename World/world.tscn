@@ -1,7 +1,6 @@
-[gd_scene load_steps=3 format=3 uid="uid://crfny5tkca6kl"]
+[gd_scene load_steps=2 format=3 uid="uid://crfny5tkca6kl"]
 
-[ext_resource type="Script" uid="uid://darfaput1urlu" path="res://Classes/Question_bool.gd" id="1_62w18"]
-[ext_resource type="Theme" uid="uid://2yq6hnljirvi" path="res://Label/Theme.tres" id="2_8a836"]
+[ext_resource type="Script" uid="uid://b1t1fy2s5ua2f" path="res://World/World.gd" id="1_62w18"]
 
 [node name="World" type="Control"]
 layout_mode = 3
@@ -10,24 +9,4 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-
-[node name="Q_BOOL" type="Panel" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
 script = ExtResource("1_62w18")
-QUES_TXT_Title = "Question Title"
-QUES_TXT_Question = "Paragraph"
-metadata/_custom_type_script = "uid://darfaput1urlu"
-
-[node name="Button" type="Button" parent="Q_BOOL"]
-custom_minimum_size = Vector2(250, 100)
-layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
-tooltip_text = "Hehehe"
-theme = ExtResource("2_8a836")
-text = "Fuck You"

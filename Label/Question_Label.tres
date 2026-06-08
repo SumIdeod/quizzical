@@ -1,12 +1,8 @@
 [gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://kuvhsi3j2qu4"]
 
-[sub_resource type="SystemFont" id="SystemFont_6v4fx"]
-font_names = PackedStringArray("Times New Roman")
-hinting = 0
-multichannel_signed_distance_field = true
-msdf_size = 100
+[ext_resource type="FontFile" uid="uid://i1eetfry6s4h" path="res://Label/soft_retro/Righteous/Righteous-Regular.ttf" id="1_fnr48"]
 
 [resource]
-font = SubResource("SystemFont_6v4fx")
-font_size = 20
-font_color = Color(0.0333333, 0, 0.1, 1)
+font = ExtResource("1_fnr48")
+font_size = 30
+font_color = Color(1, 0.93333334, 0.8, 1)

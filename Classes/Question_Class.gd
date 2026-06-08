@@ -6,6 +6,7 @@ class_name QUESTION
 var Seperator_instance = VBoxContainer
 
 func _ready() -> void:
+	
 	set_anchors_preset(Control.PRESET_FULL_RECT,true)
 	insert_Main_Seperator(self)
 	Seperator_instance = get_child(0)
@@ -38,10 +39,11 @@ func insert_Question(Parent: Node):
 	Parent.add_child(Question)
 
 @abstract func _Setup()
-
+@abstract func fade(scroll: float)
 var scroll: float = 0
 
 func _process(delta: float) -> void:
 	Seperator_instance.get_child(0).visible_ratio = scroll
 	Seperator_instance.get_child(1).visible_ratio = scroll
 	scroll += delta
+	fade(scroll)

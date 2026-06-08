@@ -2,13 +2,15 @@ extends QUESTION
 class_name Q_BOOL
 
 var Seperator_instance_sub: HBoxContainer
+var A1T: String
+var A2T: String
 func _Setup():
 	insert_Seperator(Seperator_instance)
 	Seperator_instance_sub = get_node("Seperator/Seperator")
 	insert_Gravity(Seperator_instance_sub)
 	insert_Gravity(Seperator_instance_sub)
-	insert_Button(Seperator_instance_sub.get_child(0), "True")
-	insert_Button(Seperator_instance_sub.get_child(1), "False")
+	insert_Button(Seperator_instance_sub.get_child(0), A1T)
+	insert_Button(Seperator_instance_sub.get_child(1), A2T)
 
 
 func insert_Seperator(Parent: Node):
@@ -31,3 +33,6 @@ func insert_Button(Parent: Node, Text: String):
 	Pressy.custom_minimum_size = Vector2(250,100)
 	Pressy.text = Text
 	Parent.add_child(Pressy)
+
+func fade(scroll: float):
+	Seperator_instance_sub.modulate = Color(1.0, 1.0, 1.0, scroll - 0.5)
