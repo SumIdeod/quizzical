@@ -18,8 +18,14 @@ func _Setup():
 	insert_Button(Seperator_instance_sub.get_child(1), A2T)
 	button_1 = Seperator_instance_sub.get_child(0).get_child(0)
 	button_2 = Seperator_instance_sub.get_child(1).get_child(0)
-	button_1.pressed.connect(p.bind("Piss"))
-	button_2.pressed.connect(p.bind("poop"))
+	
+	button_1.pressed.connect(evaluate.bind(true))
+	button_2.pressed.connect(evaluate.bind(false))
+
+
+func evaluate(value: bool):
+	if value == valid_answer: print(true)
+	else: print(false)
 
 func insert_Seperator(Parent: Node):
 	var Seperator: HBoxContainer = HBoxContainer.new()
@@ -44,7 +50,3 @@ func insert_Button(Parent: Node, Text: String):
 
 func fade(scroll: float):
 	Seperator_instance_sub.modulate = Color(1.0, 1.0, 1.0, scroll - 0.5)
-
-
-func p(n: String):
-	print(n)
