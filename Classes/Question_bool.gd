@@ -4,6 +4,11 @@ class_name Q_BOOL
 var Seperator_instance_sub: HBoxContainer
 var A1T: String
 var A2T: String
+
+var valid_answer: bool
+var button_1: Button
+var button_2: Button
+
 func _Setup():
 	insert_Seperator(Seperator_instance)
 	Seperator_instance_sub = get_node("Seperator/Seperator")
@@ -11,7 +16,10 @@ func _Setup():
 	insert_Gravity(Seperator_instance_sub)
 	insert_Button(Seperator_instance_sub.get_child(0), A1T)
 	insert_Button(Seperator_instance_sub.get_child(1), A2T)
-
+	button_1 = Seperator_instance_sub.get_child(0).get_child(0)
+	button_2 = Seperator_instance_sub.get_child(1).get_child(0)
+	button_1.pressed.connect(p.bind("Piss"))
+	button_2.pressed.connect(p.bind("poop"))
 
 func insert_Seperator(Parent: Node):
 	var Seperator: HBoxContainer = HBoxContainer.new()
@@ -36,3 +44,7 @@ func insert_Button(Parent: Node, Text: String):
 
 func fade(scroll: float):
 	Seperator_instance_sub.modulate = Color(1.0, 1.0, 1.0, scroll - 0.5)
+
+
+func p(n: String):
+	print(n)
